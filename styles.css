@@ -1,1 +1,19 @@
 /* your code */
+table {
+  width: 80%;
+  margin: 20px auto;
+  border-collapse: collapse;
+  font-family: Arial, sans-serif;
+}
+th, td {
+  border: 1px solid #ccc;
+  padding: 10px;
+  text-align: center;
+}
+thead {
+  background-color: #0d5c9e;
+  color: white;
+}
+tbody tr:nth-child(even) {
+  background-color: #e0e0e0;
+}
